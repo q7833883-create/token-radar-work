@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sounding · Token launch radar</title><link rel="stylesheet" href="app.css"></head>
+<body><header><b class="brand"><i aria-hidden="true">◉</i> Sounding</b><nav aria-label="Sections"><button data-page="board">Radar board</button><button data-page="live">Live tokens</button><button data-page="model">Model notes</button></nav><small id="stamp"></small></header>
+<main><section id="board"><p class="kicker">PROTOCOL RESEARCH / PRE-TOKEN</p><h1>Launch radar<span>.</span></h1><p id="intro"></p>
+<div class="overview"><article><label>WATCHLIST COVERAGE</label><strong id="coverage"></strong><small id="floor"></small></article><article><label>EARLY PROTOCOLS</label><strong id="earlyCount"></strong><small>Below the watchlist floor</small></article><article class="profile"><label>IMPLIED VALUE BY RANK</label><div id="bars"></div><small id="range"></small></article></div>
+<div class="tools"><input type="search" id="search" aria-label="Search protocols" placeholder="Search protocols…"><select id="category" aria-label="Category"></select><select id="chain" aria-label="Chain"></select><label><input type="checkbox" id="watch"> Watchlist only</label><label><input type="checkbox" id="early"> Early only</label></div>
+<div class="sectionTitle"><h2 id="tableTitle">Ranked protocols</h2><small id="count"></small></div><div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div></section>
+<section id="detail" hidden></section><section id="live" hidden></section><section id="model" hidden></section></main><script src="../data.js"></script><script src="app.js"></script></body></html>
